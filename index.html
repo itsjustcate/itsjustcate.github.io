@@ -3,9 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>My Awesome Website</title>
-
+  <title>itsjustcate</title>
   <style>
     * {
       box-sizing: border-box;
@@ -56,7 +54,8 @@
     }
 
     nav a:hover,
-    nav a:focus {
+    nav a:focus,
+    nav a.active {
       background: #6c4cff;
     }
 
@@ -68,17 +67,18 @@
       padding: 30px 20px;
     }
 
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 20px;
-    }
-
+    .page-card,
     .card {
       background: white;
       padding: 25px;
       border-radius: 15px;
       box-shadow: 0 4px 10px #00000020;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
     }
 
     footer {
@@ -122,42 +122,18 @@
   </header>
 
   <nav aria-label="Main navigation">
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
+    <a href="index.html" class="active" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
   </nav>
 
   <main>
-    <section id="about">
-      <h2>About Me</h2>
+    <div class="page-card">
+      <h2>Welcome</h2>
       <p>I make DJAI Bots.</p>
-    </section>
-
-    <section id="projects">
-      <h2>My Projects</h2>
-
-      <div class="cards">
-        <div class="card">
-          <h3>Project One</h3>
-          <p>Explain your first project.</p>
-        </div>
-
-        <div class="card">
-          <h3>Project Two</h3>
-          <p>Explain your second project.</p>
-        </div>
-
-        <div class="card">
-          <h3>Project Three</h3>
-          <p>Explain your third project.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Tell visitors how they can reach you.</p>
-    </section>
+      <p>Use the menu to learn more about me and my projects.</p>
+    </div>
   </main>
 
   <footer>
