@@ -1,7 +1,120 @@
 <!DOCTYPE html>
-<html>
-  <body style="text-align:center; background:#fff4c2;">
-    <h1>Hello! I made a website! 🎉</h1>
-    <p>Welcome to my little corner of the internet.</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Awesome Website</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff7dc;
+      color: #2d2d2d;
+    }
+
+    header {
+      background: #6c4cff;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      background: #2d2d2d;
+      padding: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px #00000020;
+    }
+
+    footer {
+      background: #2d2d2d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Welcome to My Website!</h1>
+    <p>This is my special place on the internet.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Write something interesting about yourself here.</p>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Project One</h3>
+          <p>Explain your first project.</p>
+        </div>
+
+        <div class="card">
+          <h3>Project Two</h3>
+          <p>Explain your second project.</p>
+        </div>
+
+        <div class="card">
+          <h3>Project Three</h3>
+          <p>Explain your third project.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Tell visitors how they can reach you.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by Your Name</p>
+  </footer>
+
+</body>
 </html>
