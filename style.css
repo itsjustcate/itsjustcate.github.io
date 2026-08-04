@@ -22,8 +22,8 @@
 
     header {
       grid-area: header;
-      background: #6c4cff;
-      color: white;
+      background: #F5C542;
+      color: #087F78;
       text-align: center;
       padding: 60px 20px;
     }
@@ -65,7 +65,7 @@
 
     .page-card,
     .card {
-      background: white;
+      background: #FFF9E8;
       padding: 25px;
       border-radius: 15px;
       box-shadow: 0 4px 10px #00000020;
