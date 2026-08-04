@@ -16,7 +16,7 @@
         "nav main"
         "nav footer";
       font-family: Arial, sans-serif;
-      background: #fff7dc;
+      background: #FFF9E8;
       color: #2d2d2d;
     }
 
@@ -42,7 +42,7 @@
     }
 
     nav a {
-      color: white;
+      color: #087F78;
       text-decoration: none;
       text-align: center;
       padding: 12px;
@@ -52,7 +52,7 @@
     nav a:hover,
     nav a:focus,
     nav a.active {
-      background: #6c4cff;
+      background: #C98512;
     }
 
     main {
